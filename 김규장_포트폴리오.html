@@ -2313,6 +2313,11 @@
         }
 
         /* ───────── 보드게임 경험 ───────── */
+        .knight-gif { position: relative; display: block; border: 2px solid var(--ink); border-radius: 10px; overflow: hidden; box-shadow: 3px 3px 0 var(--ink); transform: rotate(-2deg); transition: transform 0.2s; }
+        .knight-gif:hover { transform: rotate(0deg) scale(1.03); }
+        .knight-gif img { display: block; width: 100%; height: auto; }
+        .kg-play { position: absolute; left: 6px; bottom: 6px; padding: 1px 7px; border-radius: 5px; background: var(--ink); color: #fff; font-size: 0.72rem; font-weight: 800; }
+
         .hobby-list {
             margin-top: 1.25rem;
         }
@@ -2814,6 +2819,7 @@
         .board-pair .go-card, .board-pair .example-card { margin-top: 0; grid-template-columns: 120px 1fr; gap: 1.1rem; padding: 0.9rem; }
         .board-pair .go-years .num { font-size: 2.4rem; }
         .board-pair .example-card h3 { font-size: 1.15rem; }
+        .board-pair .example-card { grid-template-columns: minmax(150px, 46%) 1fr; }
 
         @media (max-width: 760px) {
             .tool-cards.tool-grid, .exp-cards.exp-grid, .games-foot { grid-template-columns: 1fr; }
@@ -3739,16 +3745,11 @@
                     </div>
                 </div>
                 <div class="example-card reveal">
-                    <svg class="knight-board" viewBox="0 0 200 200" aria-hidden="true">
-                            <rect x="10" y="10" width="180" height="180" fill="none" stroke="#1f5bd6" stroke-width="2"/>
-                            <rect x="10" y="10" width="36" height="36" fill="none"/><rect x="46" y="10" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="82" y="10" width="36" height="36" fill="none"/><rect x="118" y="10" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="154" y="10" width="36" height="36" fill="none"/><rect x="10" y="46" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="46" y="46" width="36" height="36" fill="none"/><rect x="82" y="46" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="118" y="46" width="36" height="36" fill="none"/><rect x="154" y="46" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="10" y="82" width="36" height="36" fill="none"/><rect x="46" y="82" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="82" y="82" width="36" height="36" fill="none"/><rect x="118" y="82" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="154" y="82" width="36" height="36" fill="none"/><rect x="10" y="118" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="46" y="118" width="36" height="36" fill="none"/><rect x="82" y="118" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="118" y="118" width="36" height="36" fill="none"/><rect x="154" y="118" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="10" y="154" width="36" height="36" fill="none"/><rect x="46" y="154" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="82" y="154" width="36" height="36" fill="none"/><rect x="118" y="154" width="36" height="36" fill="rgba(31,91,214,0.12)"/><rect x="154" y="154" width="36" height="36" fill="none"/>
-                            <path class="draw" pathLength="1" d="M28 172 L64 100 L136 64 L172 136 L100 172" fill="none" stroke="#e5484d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="28" cy="172" r="9" fill="#fbfdff"/><text x="28" y="177" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#1f5bd6" stroke="none">1</text><circle cx="64" cy="100" r="9" fill="#fbfdff"/><text x="64" y="105" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#1f5bd6" stroke="none">2</text><circle cx="136" cy="64" r="9" fill="#fbfdff"/><text x="136" y="69" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#1f5bd6" stroke="none">3</text><circle cx="172" cy="136" r="9" fill="#fbfdff"/><text x="172" y="141" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#1f5bd6" stroke="none">4</text><circle cx="100" cy="172" r="9" fill="#fbfdff"/><text x="100" y="177" text-anchor="middle" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="700" fill="#1f5bd6" stroke="none">5</text>
-                        </svg>
+                    <a class="knight-gif" href="https://guzang03-hue.github.io/Knight-Tour/" target="_blank" rel="noopener noreferrer"><img src="gif/knight_board.gif" alt="기사의 여행 플레이: 나이트 이동으로 꽃을 심으며 성까지 가는 장면" loading="lazy"><span class="kg-play">▶ 플레이</span></a>
                     <div>
-                        <p class="kicker">예시 | 체스 기반</p>
+                        <p class="kicker">예시 | 체스 기반 퍼즐</p>
                         <h3>기사의 여행</h3>
-                        <p class="muted">체스를 기반으로 직접 만든 게임입니다. 보드게임의 규칙을 게임 메카닉스로 옮긴 사례입니다.</p>
+                        <p class="muted">나이트처럼 L자로만 움직여 모든 칸에 꽃을 심는 퍼즐입니다. 체스 규칙을 게임 메카닉스로 옮겼습니다. <a class="play-link" href="https://guzang03-hue.github.io/Knight-Tour/" target="_blank" rel="noopener noreferrer">플레이하기</a></p>
                         <div class="doc-pair"><a class="doc-link" href="%EC%99%84%EC%84%B1PDF/20261016_%EC%B0%BD%EC%9E%91%ED%8D%BC%EC%A6%90_%EA%B8%B0%EC%82%AC%EC%9D%98%EC%97%AC%ED%96%89_%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%B0%BD%EC%9E%91_%EA%B9%80%EA%B7%9C%EC%9E%A5_v4.pdf" target="_blank" rel="noopener noreferrer">시스템 기획서 <small>PDF</small></a><a class="doc-link" href="%EC%99%84%EC%84%B1PDF/20261103_%EC%B0%BD%EC%9E%91%ED%8D%BC%EC%A6%90_%EA%B8%B0%EC%82%AC%EC%9D%98%EC%97%AC%ED%96%89_%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%95%88_%EA%B9%80%EA%B7%9C%EC%9E%A5_v4.pdf" target="_blank" rel="noopener noreferrer">업데이트 제안서 <small>PDF</small></a></div>
                     </div>
                 </div>
