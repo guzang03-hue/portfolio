@@ -2313,10 +2313,8 @@
         }
 
         /* ───────── 보드게임 경험 ───────── */
-        .knight-gif { position: relative; display: block; border: 2px solid var(--ink); border-radius: 10px; overflow: hidden; box-shadow: 3px 3px 0 var(--ink); transform: rotate(-2deg); transition: transform 0.2s; }
-        .knight-gif:hover { transform: rotate(0deg) scale(1.03); }
+        .knight-gif { position: relative; display: block; border: 2px solid var(--ink); border-radius: 10px; overflow: hidden; }
         .knight-gif img { display: block; width: 100%; height: auto; }
-        .kg-play { position: absolute; left: 6px; bottom: 6px; padding: 1px 7px; border-radius: 5px; background: var(--ink); color: #fff; font-size: 0.72rem; font-weight: 800; }
 
         .hobby-list {
             margin-top: 1.25rem;
@@ -2819,7 +2817,6 @@
         .board-pair .go-card, .board-pair .example-card { margin-top: 0; grid-template-columns: 120px 1fr; gap: 1.1rem; padding: 0.9rem; }
         .board-pair .go-years .num { font-size: 2.4rem; }
         .board-pair .example-card h3 { font-size: 1.15rem; }
-        .board-pair .example-card { grid-template-columns: minmax(150px, 46%) 1fr; }
 
         @media (max-width: 760px) {
             .tool-cards.tool-grid, .exp-cards.exp-grid, .games-foot { grid-template-columns: 1fr; }
@@ -3745,7 +3742,7 @@
                     </div>
                 </div>
                 <div class="example-card reveal">
-                    <a class="knight-gif" href="https://guzang03-hue.github.io/Knight-Tour/" target="_blank" rel="noopener noreferrer"><img src="gif/knight_board.gif" alt="기사의 여행 플레이: 나이트 이동으로 꽃을 심으며 성까지 가는 장면" loading="lazy"><span class="kg-play">▶ 플레이</span></a>
+                    <a class="knight-gif" href="https://guzang03-hue.github.io/Knight-Tour/" target="_blank" rel="noopener noreferrer"><img src="projects/knight_board.jpg" alt="기사의 여행 인게임 화면: 나이트 경로를 따라 꽃이 핀 보드" loading="lazy"></a>
                     <div>
                         <p class="kicker">예시 | 체스 기반 퍼즐</p>
                         <h3>기사의 여행</h3>
